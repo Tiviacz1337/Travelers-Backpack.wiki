@@ -1,5 +1,3 @@
-# Automation
-
 - Inserting and extracting items from base backpack inventory - input is on the top, output is on the bottom of the backpack.
 - Inserting and extracting items from crafting grid - input is on the rear side, output is on the front side of the backpack.
 - Inserting and extracting fluid from fluid tanks:

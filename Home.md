@@ -1,1 +1,1 @@
-# Welcome to the Traveler's Backpack wiki!
+Welcome to the Traveler's Backpack wiki!

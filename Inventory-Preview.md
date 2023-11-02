@@ -1,4 +1,4 @@
-<p><img src="https://i.imgur.com/VXf82tj.gif" width="584" height="650" /></p>
+<p><img src="https://i.imgur.com/XBB0wlj.gif" width="584" height="650" /></p>
 
 - **Blue slots** stand for base backpack inventory, where you can store your items.
 - **Green slots** accept only tools and provide special inventory action - Tool cycle (See below)

@@ -1,1 +1,1 @@
-## ## # Traveler's Backpack adds few items to loot tables
+## Traveler's Backpack adds few items to loot tables

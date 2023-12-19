@@ -30,14 +30,14 @@ Here you can see in-depth description of all available abilities
   - Regeneration I  
   - Strength I  
 * Enderman Backpack - Extends range distance by 1 block  
-Blaze Backpack - Immunity to fall damage and small fireballs sent by blaze
-Ghast Backpack - Ghasts see you as an allay, unless you attack them
-Magma Cube Backpack - Immunity to fire damage
-Spider Backpack - Have you ever tried climbing walls?
-Wither Backpack - Immunity to wither effect
-Bat Backpack - Provides seeing in the dark! Batman Batman Batman
-Bee Backpack - Attacking creatures stings them causing poisoning, which lasts 4 seconds
-Ocelot Backpack - If nearby hostile mob, grants speed effect
-Cow Backpack - Cleanses all negative effects
-Chicken Backpack - Have you ever wanted to be a chicken? No? Well, now you are! You'll lay eggs!
-Squid Backpack - Grants water breathing and night vision effects while being in water
+* Blaze Backpack - Immunity to fall damage, removes small fireballs sent by blazes if they hit player  
+* Ghast Backpack - Ghasts will not attack player first, unless they are being attacked  
+* Magma Cube Backpack - Fire Resistance I  
+* Spider Backpack - Allows wearer to climb walls just like ladders  
+* Wither Backpack - Removes inflicted wither effect  
+* Bat Backpack - Night Vision I    
+* Bee Backpack - Stings attacked creature with strength of 1 heart, increases stinger count in attacked creature (if possible) and grants poison I for 4 seconds  
+* Ocelot Backpack - If nearby hostile mob, grants speed I  
+* Cow Backpack - Cleanses all negative effects. The cooldown is randomly selected from range: [min, max] [450 seconds, 600 seconds]   
+* Chicken Backpack - Spawns egg every [min, max] [360 seconds, 600 seconds] (Time selected from this range)
+* Squid Backpack - Water Breathing I and Night Vision I while being in water

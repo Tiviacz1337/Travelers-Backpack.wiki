@@ -39,5 +39,6 @@ Traveler's Backpack adds few items to loot tables, you can see all loot tables m
 * **End City Treasure**  
   Gold Tier Upgrade - 7% Chance  
   Diamond Tier Upgrade - 6% Chance 
-  
+
+Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Librarian Villager on 3rd level (Journeyman)
 

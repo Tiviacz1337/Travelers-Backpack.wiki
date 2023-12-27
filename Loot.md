@@ -32,7 +32,7 @@ Traveler's Backpack adds few items to loot tables, you can see all loot tables m
   Iron Tier Upgrade - 7% Chance  
   Gold Tier Upgrade - 6% Chance  
 
-* **Nether Bridge**  
+* **Bastion Treasure**  
   Iron Tier Upgrade - 7% Chance  
   Gold Tier Upgrade - 6% Chance  
 

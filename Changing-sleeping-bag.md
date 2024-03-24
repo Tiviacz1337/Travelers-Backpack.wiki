@@ -1,0 +1,1 @@
+Hold the desired sleeping bag in hand and Shift + Right click on placed backpack on the ground to change sleeping bags

@@ -1,0 +1,1 @@
+Hold shift and click on chosen tank to drain fluid.

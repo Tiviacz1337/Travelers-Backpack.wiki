@@ -1,0 +1,1 @@
+You can perform this action if you're holding a tool, wearing a backpack and at least one tool slot isn't empty in backpack's inventory. At first hold **Z** (Configurable), then **scroll up or down** (Can be set to use keybind only in config). It will replace your current tool with one from tool slot. Such a useful trick!

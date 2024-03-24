@@ -1,1 +1,0 @@
-Here's the list of available integrations

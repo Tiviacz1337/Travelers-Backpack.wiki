@@ -11,6 +11,3 @@ Drinking milk works just like drinking milk from bucket
 
 - **Potion**  
 Effect of stored potion in the tank  
-     
-     
-**More in integrations page**

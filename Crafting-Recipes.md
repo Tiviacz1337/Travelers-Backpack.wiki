@@ -1,10 +1,31 @@
+- Apply Tier Upgrade to Backpack (The backpack must be upgraded sequentially according to the recipes below)
+
+<img src="https://i.imgur.com/BzD3Rhn.png" alt="crafting recipe" width="300" height="139"/>\
+<img src="https://i.imgur.com/rRvdz6o.png" alt="crafting recipe" width="300" height="139"/>\
+<img src="https://i.imgur.com/ZHUR19S.png" alt="crafting recipe" width="300" height="139"/>\
+<img src="https://i.imgur.com/kaytqem.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- Apply Crafting Upgrade to Backpack
+
+<img src="https://i.imgur.com/GG6Guuf.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- Traveler's Backpack
+
+<img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
 - Backpack tank
 
 <img src="https://i.imgur.com/TTxmxwY.png" alt="crafting recipe" width="300" height="139"/>
 
 ***
 
-- Sleeping bag
+- Sleeping bag (All wool colors can be used instead of red)
 
 <img src="https://i.imgur.com/Rv90ovL.png" alt="crafting recipe" width="300" height="139"/>
 
@@ -34,16 +55,12 @@
 
 ***
 
-- Traveler's Backpack
-
-<img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
-
-***
-
 - Dyed Traveler's Backpack
 
 <img src="https://i.imgur.com/elUJOuV.png" alt="crafting recipe" width="300" height="139"/>
 
 ***
+
+- Custom Traveler's Backpack to Standard
 
 <img src="https://i.imgur.com/vTo2s2c.png" alt="crafting recipe" width="300" height="139"/>

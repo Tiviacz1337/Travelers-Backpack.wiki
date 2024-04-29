@@ -16,6 +16,12 @@
 
 ***
 
+- Crafting upgrade
+
+<img src="https://i.imgur.com/H7PG6wT.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
 - Hose nozzle
 
 <img src="https://i.imgur.com/zN69jUg.png" alt="crafting recipe" width="300" height="139"/>

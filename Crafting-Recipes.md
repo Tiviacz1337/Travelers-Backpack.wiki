@@ -1,4 +1,4 @@
-- Apply Tier Upgrade to Backpack (The backpack must be upgraded sequentially according to the recipes below)
+- Apply Tier Upgrade to Backpack (Smithing Table) (The backpack must be upgraded sequentially according to the recipes below)
 
 <img src="https://i.imgur.com/BzD3Rhn.png" alt="crafting recipe" width="300" height="139"/>\
 <img src="https://i.imgur.com/rRvdz6o.png" alt="crafting recipe" width="300" height="139"/>\
@@ -7,7 +7,7 @@
 
 ***
 
-- Apply Crafting Upgrade to Backpack
+- Apply Crafting Upgrade to Backpack (Smithing Table)
 
 <img src="https://i.imgur.com/GG6Guuf.png" alt="crafting recipe" width="300" height="139"/>
 

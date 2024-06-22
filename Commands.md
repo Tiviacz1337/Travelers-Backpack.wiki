@@ -28,17 +28,17 @@ Removes the backpack that is currently on the player's back.
 
 ***
 
-- **Restore Command**
-
-Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder. The UUID of the file is printed to the console.
-
-*/tb restore (PlayerName) (BackpackUUID)*
-
-***
-
 - **Unpack Command**
 
 Drops all contents of selected backpack on the ground.
 
 */tb unpack (PlayerName)*  
 */tb unpack (CoordinatesOfBackpack)*
+
+***
+
+# Restore Command
+
+Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder. The UUID of the file is printed to the console.
+
+*/tb restore (PlayerName) (BackpackUUID)*

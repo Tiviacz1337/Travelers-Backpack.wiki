@@ -39,6 +39,19 @@ Drops all contents of selected backpack on the ground.
 
 # Restore Command
 
+- **Restore Command**
+
+Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder.
+Backpack file name is created with following formula: <BackpackName>_<CurrentDate>-<CurrentTime>
+
+![image](https://github.com/Tiviacz1337/Travelers-Backpack/assets/34790800/b2d1ba3f-13b6-4707-981a-22c45956e765)
+
+*/tb restore (PlayerName) (BackpackFileName)*
+
+***
+
+- **Old Restore Command**
+
 Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder. The UUID of the file is printed to the console.
 
 */tb restore (PlayerName) (BackpackUUID)*

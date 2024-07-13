@@ -41,7 +41,7 @@ Drops all contents of selected backpack on the ground.
 
 - **Restore Command**
 
-Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder.
+Allows to restore lost backpack. Every time the player dies with the backpack equipped, a unique file with backpack data is created in the backpack folder, which is located in the world folder.  
 Backpack file name is created with following formula: (BackpackName)_(DateOfDeath)-(TimeOfDeath)
 
 ![image](https://github.com/user-attachments/assets/66c0a275-d6d2-4c03-88ff-94e6ec779fd5)

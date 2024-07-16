@@ -71,4 +71,12 @@
 
 - Iron  
 
-![iron](https://github.com/user-attachments/assets/8cc7cac4-d66d-4db6-b9a1-f68d467ff5f8)
+<img src="https://i.imgur.com/Eo6QE3T.png" alt="crafting recipe" width="300" height="139"/>  
+  
+- Gold  
+
+<img src="https://i.imgur.com/vmVLsHz.png" alt="crafting recipe" width="300" height="139"/>  
+  
+- Diamond
+  
+<img src="https://i.imgur.com/3To4BSv.png" alt="crafting recipe" width="300" height="139"/>  

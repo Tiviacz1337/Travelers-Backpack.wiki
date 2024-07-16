@@ -222,3 +222,75 @@
 - Skeleton
   
 <img src="https://i.imgur.com/ItTD64i.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Spider
+  
+<img src="https://i.imgur.com/LmjIo4R.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Wither
+  
+<img src="https://i.imgur.com/PaQZrJB.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Bee
+  
+<img src="https://i.imgur.com/V8269vn.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Wolf
+  
+<img src="https://i.imgur.com/XkThRrJ.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Fox
+  
+<img src="https://i.imgur.com/GNrVNTv.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Ocelot
+  
+<img src="https://i.imgur.com/ypJPvVM.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Horse
+  
+<img src="https://i.imgur.com/8GK2gLQ.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Cow
+  
+<img src="https://i.imgur.com/fDElLE6.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Pig
+  
+<img src="https://i.imgur.com/kfWAbZP.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Sheep
+  
+<img src="https://i.imgur.com/JipDK74.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Chicken
+  
+<img src="https://i.imgur.com/NDSPhfw.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Squid
+  
+<img src="https://i.imgur.com/8HeekpR.png" alt="crafting recipe" width="300" height="139"/>  

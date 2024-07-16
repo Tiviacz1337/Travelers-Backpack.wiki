@@ -87,9 +87,9 @@
 
 ***
 
-- Netherite *****
+- Netherite
   
-<img src="https://i.imgur.com/3To4BSv.png" alt="crafting recipe" width="300" height="139"/>  
+<img src="https://i.imgur.com/gkzbjyC.png" alt="crafting recipe" width="300" height="139"/>  
 
 ***
 

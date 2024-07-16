@@ -64,3 +64,11 @@
 - Custom Traveler's Backpack to Standard
 
 <img src="https://i.imgur.com/vTo2s2c.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+## Custom Traveler's Backpacks
+
+- Iron  
+
+![iron](https://github.com/user-attachments/assets/8cc7cac4-d66d-4db6-b9a1-f68d467ff5f8)

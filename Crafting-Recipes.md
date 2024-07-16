@@ -72,11 +72,153 @@
 - Iron  
 
 <img src="https://i.imgur.com/Eo6QE3T.png" alt="crafting recipe" width="300" height="139"/>  
-  
+
+***
+
 - Gold  
 
 <img src="https://i.imgur.com/vmVLsHz.png" alt="crafting recipe" width="300" height="139"/>  
-  
+
+***
+
 - Diamond
   
 <img src="https://i.imgur.com/3To4BSv.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Netherite *****
+  
+<img src="https://i.imgur.com/3To4BSv.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Lapis
+  
+<img src="https://i.imgur.com/cypIxaq.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Redstone
+  
+<img src="https://i.imgur.com/AgZzIWX.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Coal
+  
+<img src="https://i.imgur.com/sAiSt5g.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Quartz
+  
+<img src="https://i.imgur.com/G9JXZQm.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Bookshelf
+  
+<img src="https://i.imgur.com/YvLdIlE.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- End
+  
+<img src="https://i.imgur.com/BXzeEep.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Nether
+  
+<img src="https://i.imgur.com/p0N9e63.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Sandstone
+  
+<img src="https://i.imgur.com/bKjpKqJ.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Snow
+  
+<img src="https://i.imgur.com/PSEdx5U.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Sponge
+  
+<img src="https://i.imgur.com/j4DbbVj.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Cake
+  
+<img src="https://i.imgur.com/8FxOM51.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Cactus
+  
+<img src="https://i.imgur.com/dO3Ocl0.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Hay
+  
+<img src="https://i.imgur.com/pA5dwAz.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Melon
+  
+<img src="https://i.imgur.com/dJyS7Iu.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Pumpkin
+  
+<img src="https://i.imgur.com/PlBbaQY.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Creeper
+  
+<img src="https://i.imgur.com/TogEPjb.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Dragon
+  
+<img src="https://i.imgur.com/MhZRxc9.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Enderman
+  
+<img src="https://i.imgur.com/b05YUNI.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Blaze
+  
+<img src="https://i.imgur.com/Ier4tMe.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Ghast
+  
+<img src="https://i.imgur.com/ExKy2Kf.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Magma Cube
+  
+<img src="https://i.imgur.com/5uXYSrZ.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Skeleton
+  
+<img src="https://i.imgur.com/ItTD64i.png" alt="crafting recipe" width="300" height="139"/>  

@@ -13,7 +13,7 @@
 
 ***
 
-- Traveler's Backpack
+- (OLD) Traveler's Backpack - (New - use string instead of gold ingot, tanks are optional)
 
 <img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
 

@@ -7,7 +7,7 @@
 
 ***
 
-- Apply Crafting Upgrade to Backpack (Smithing Table)
+- Apply Crafting Upgrade to Backpack (Smithing Table) [OLD] - If it doesn't work put upgrade in any empty slot on the right side of the backpack inventory
 
 <img src="https://i.imgur.com/GG6Guuf.png" alt="crafting recipe" width="300" height="139"/>
 

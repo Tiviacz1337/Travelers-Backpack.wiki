@@ -61,7 +61,7 @@
 
 ***
 
-- Custom Traveler's Backpack to Standard
+- (OLD) Custom Traveler's Backpack to Standard (New - place backpack on the ground and shift + right click with Shears in hand)
 
 <img src="https://i.imgur.com/vTo2s2c.png" alt="crafting recipe" width="300" height="139"/>
 

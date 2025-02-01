@@ -31,7 +31,7 @@
 
 ***
 
-- Tier upgrades
+- (OLD) Tier upgrades (New - Blank Upgrade - leather in the center, 4 strings on each side, corners empty) (Rest of tier upgrades not changed)
 
 <img src="https://i.imgur.com/GUZPhLJ.gif" alt="crafting recipe" width="300" height="139"/>
 

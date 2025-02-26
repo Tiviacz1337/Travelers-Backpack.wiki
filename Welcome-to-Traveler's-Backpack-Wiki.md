@@ -1,5 +1,3 @@
-# Welcome to the Traveler's Backpack wiki!
-
 Here you can find important information about the mod's mechanics!
 
 FAQ: 

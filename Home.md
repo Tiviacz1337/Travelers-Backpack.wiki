@@ -9,13 +9,23 @@ FAQ:
 <img src="https://i.imgur.com/8wR8Thg.png" alt="all backpacks showcase" height="650"/>
 
 ## Equip Backpack  
-Curios/Trinkets/Accessories integration disabled  
+_Curios/Trinkets/Accessories integration disabled_  
+- Open backpack in hand
+- Click Equip Button
+- Access Backpack by clicking icon in inventory or by clicking B key (Default)  
+  
 ![EQUIP - optimized](https://github.com/user-attachments/assets/ff871268-959b-4c31-b73d-afc6c3b1d6d5)
 
 ## Unequip Backpack  
-Curios/Trinkets/Accessories integration disabled  
+_Curios/Trinkets/Accessories integration disabled_  
+- Open equipped backpack via keybind or icon in inventory
+- Click _3 Dots_ button to show all buttons
+- Click Unequip button
+  
 ![GIF UNEQUIP - optimized](https://github.com/user-attachments/assets/d43de389-3387-46d2-92eb-e29f1f1a3116)
 
 ## Equip/Unequip Backpack  
-Curios/Trinkets/Accessories Integration enabled - Follow this if buttons are not visible  
+_Curios/Trinkets/Accessories Integration enabled - Follow this if buttons are not visible_  
+- Equip/Unequip backpack from back slot if buttons in Backpack GUI are not visible  
+  
 ![GIF INTEGRATION - optimized](https://github.com/user-attachments/assets/276d7fdc-3f2e-466d-98d7-1321f016e36e)

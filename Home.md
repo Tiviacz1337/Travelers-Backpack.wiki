@@ -6,7 +6,7 @@ FAQ:
 - [How do functionality upgrades work? How to craft them?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
 - [How to change sleeping bag color?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Changing-sleeping-bag)
 - How can I revert custom backpack skin back to standard backpack?
-- My ability doesn't work, what to do? 
+- [My ability doesn't work, what to do?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#toggle-ability)
 - [How to use Tool Slots?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Tool-swapping)
 - [How to use Hose?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/How-to-use-Hose)
 - [I died with a equipped backpack and it disappeared, how to get it back?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Commands#restore-command)
@@ -35,3 +35,10 @@ _Curios/Trinkets/Accessories Integration enabled - Follow this if buttons are no
 - Equip/Unequip backpack from back slot if buttons in Backpack GUI are not visible  
   
 ![GIF INTEGRATION - optimized](https://github.com/user-attachments/assets/276d7fdc-3f2e-466d-98d7-1321f016e36e)
+
+## Toggle Ability  
+Ability works only if backpack is equipped on the back, if it doesn't work make sure the ability is enabled in backpack GUI
+  
+![Ability Toggle GIF](https://github.com/user-attachments/assets/d3b73e28-442b-4389-9e61-0d6f4d379f54)  
+
+

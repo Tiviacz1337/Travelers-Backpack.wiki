@@ -1,7 +1,16 @@
-A valid bug report needs to contain the following informations
-* Forge version (Not latest, ex. 14.23.5.2838)
-* Well described issue
+## A crash occurs when you try to open your backpack?
+**Try resetting your backpack:**
+- Place Backpack on the ground
+- Hold Blank Upgrade in main hand
+- Hold Shift + hit Right click on backpack
+- It will drop all items and upgrades around your backpack and reset it to default settings
 
-If you use modpack, delete all mods and check, if problem still persists. If not, navigate which mod causes incompatibility with Traveler's Backpack. It will help me investigate problems. Thanks!
+## Reporting bugs/suggestions
+
+A valid bug report needs to contain the following informations
+* Minecraft version
+* ModLoader version
+* Traveler's Backpack mod version
+* Issue reproduction steps
 
 Go to issues page --> [Click](https://github.com/Tiviacz1337/Travelers-Backpack/issues)

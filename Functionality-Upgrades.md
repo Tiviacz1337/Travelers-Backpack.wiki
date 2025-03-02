@@ -1,1 +1,39 @@
-### WIP 
+You can equip your backpack with a few functionality upgrades. Any upgrade can be disabled via config if it doesn't match the theme.  
+
+- ## Tanks Upgrade  
+![tanks_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/915d1ab7-b4e9-440c-b0ca-577684c70b8d)  
+Enhances the backpack with two fluid tanks.  
+Fluids can be added through the upgrade tab slots or by holding a fluid container at the cursor and clicking on the desired tank.  
+Potions can be stored in the tank, preserving their effects and allowing them to be used with a hose in drink mode.  
+Splash and lingering potions can also be stored and used with the hose in spill mode to throw them into the world.
+
+- ## Crafting Upgrade
+![crafting_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/3350e651-fb56-4c82-ac9b-1c0c26bc3d2e)  
+Adds a crafting grid to the backpack.  
+An arrow in the upgrade tab determines whether the crafted item goes to the backpack or the player's inventory when shift-clicked.  
+
+- ## Feeding Upgrade  
+![feeding_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/513b7be1-0aaa-471e-b633-bebd335e5b11)  
+Feeds the player with food from the backpack.  
+**Applying upgrade without changing the filter settings will eat every food from the backpack, starting from the top - foods with negative effects are ignored.**  
+
+- ## Magnet Upgrade  
+![magnet_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/75973d01-add5-4f3c-aba6-56f98cb0ac91)  
+Pulls nearby items to the player in a radius of 5 blocks (Pull range can be changed in config)  
+**Applying upgrade without changing the filter settings will pull all detected items to the player.**
+
+- ## Pickup Upgrade  
+![pickup_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/a1026b8c-e5bd-4562-b002-8476a2a25f67)  
+Allows items to be picked up from the ground and stored directly in the backpack.  
+**Applying upgrade without changing the filter settings will pickup all items and place them in the backpack storage.**
+
+- ## Void Upgrade  
+![void_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/0da171c2-3c7a-4199-9506-31a03463b0c7)  
+Provides a trash slot for manual item deletion and filters to automatically void items when they enter the backpack via the Pickup Upgrade or hoppers.  
+**Applying upgrade without changing the filter settings will not void any items. Add an item to the filter slot to have it voided when it enters the backpack via the Pickup Upgrade or a Hopper.**
+
+- ## Jukebox Upgrade  
+![jukebox_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/187ddfb3-2517-4880-b970-cbc64b4de091)  
+Allows listening to music.  
+Accepts only music disks in the slot.  
+Music is available only for player who wears the backpack, other players do not hear the music.  

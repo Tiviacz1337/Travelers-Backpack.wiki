@@ -1,3 +1,5 @@
+**_OUTDATED_**
+
 Backpack Inventory contains few buttons, which appear in proper conditions. You can learn about them below.
 
 ***

@@ -3,6 +3,7 @@ Here you can find important information about the mod's mechanics!
 FAQ: 
 - [How to equip the backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#equip-backpack-curiostrinketsaccessories-integration-disabled)
 - [How to unequip the backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#unequip-backpack-curiostrinketsaccessories-integration-disabled)
+- [How do functionality upgrades work?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
 - My ability doesn't work, what to do? 
 - My game crashed and I think it's backpack's fault, what to do?
 

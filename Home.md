@@ -4,7 +4,11 @@ FAQ:
 - [How to equip the backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#equip-backpack-curiostrinketsaccessories-integration-disabled)
 - [How to unequip the backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#unequip-backpack-curiostrinketsaccessories-integration-disabled)
 - [How do functionality upgrades work? How to craft them?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
+- [How to change sleeping bag color?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Changing-sleeping-bag)
+- How can I revert custom backpack skin back to standard backpack?
 - My ability doesn't work, what to do? 
+- [How to use Hose?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/How-to-use-Hose)
+- [I died with a equipped backpack and it disappeared, how to get it back?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Commands#restore-command)
 - [My game crashed and I think it's backpack's fault, what to do?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Reporting-bugs-&-suggestions)
 
 <img src="https://i.imgur.com/8wR8Thg.png" alt="all backpacks showcase" height="650"/>

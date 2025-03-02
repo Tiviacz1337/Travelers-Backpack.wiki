@@ -189,7 +189,7 @@
 
 ***
 
-- Dragon
+- Dragon (Old - in latest versions use dragon head instead of dragon egg)
   
 <img src="https://i.imgur.com/MhZRxc9.png" alt="crafting recipe" width="300" height="139"/>  
 
@@ -231,7 +231,7 @@
 
 ***
 
-- Wither
+- Wither (Old - in latest versions use 3 wither skulls in upper row instead of 1)
   
 <img src="https://i.imgur.com/PaQZrJB.png" alt="crafting recipe" width="300" height="139"/>  
 
@@ -291,6 +291,6 @@
 
 ***
 
-- Squid
+- Squid (Old - additionally use glowing squid ink on the corners in latest versions)
   
 <img src="https://i.imgur.com/8HeekpR.png" alt="crafting recipe" width="300" height="139"/>  

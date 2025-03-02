@@ -1,3 +1,5 @@
+_**FEW ABILITIES ARE OUTDATED AND WERE CHANGED IN LATEST VERSIONS OF THE MOD - PAGE WILL BE UPDATED SOON**_
+
 Here you can see in-depth description of all available abilities
 
 ***

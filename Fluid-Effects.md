@@ -7,7 +7,7 @@ Jump Boost I for 60 secounds
 Dig Slowdown VI for 60 seconds  
 
 - **Milk**  
-Drinking milk works just like drinking milk from bucket  
+Drinking milk works just like drinking milk from bucket (Only Forge/NeoForge)
 
 - **Potion**  
 Effect of stored potion in the tank  

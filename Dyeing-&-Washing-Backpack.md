@@ -1,0 +1,1 @@
+The Standard backpack can be combined with any dyes you choose in crafting to create a unique look. To wash off the current color of the backpack, fill a cauldron with water and right-click on it while holding the backpack.

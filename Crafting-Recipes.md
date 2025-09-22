@@ -34,13 +34,30 @@
 
 ***
 
-- (OLD) Tier upgrades (New - Blank Upgrade - leather in the center, 4 strings on each side, corners empty) (Rest of tier upgrades not changed)
+- (OLD) Tier upgrades
 
 <img src="https://i.imgur.com/GUZPhLJ.gif" alt="crafting recipe" width="300" height="139"/>
 
+- (CURRENT) Tier Upgrades
+
+- Blank Upgrade
+<img src="https://i.imgur.com/ORpC62a.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Iron Tier Upgrade
+<img src="https://i.imgur.com/Yw6FLrT.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Gold Tier Upgrade
+<img src="https://i.imgur.com/wNioQBh.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Diamond Tier Upgrade
+<img src="https://i.imgur.com/hmiXaTN.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Netherite Tier Upgrade
+<img src="https://i.imgur.com/Bc5vPtH.png" alt="crafting recipe" width="300" height="139"/>  
+
 ***
 
-- Crafting upgrade
+- Crafting upgrade (OLD - for current upgrades recipes see this [link](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
 
 <img src="https://i.imgur.com/H7PG6wT.png" alt="crafting recipe" width="300" height="139"/>
 
@@ -95,6 +112,12 @@
 <img src="https://i.imgur.com/gkzbjyC.png" alt="crafting recipe" width="300" height="139"/>  
 
 ***
+
+- Emerald
+
+<img src="https://i.imgur.com/Eg5CnHy.png" alt="crafting recipe" width="300" height="139"/>  
+
+*** 
 
 - Lapis
   
@@ -192,9 +215,13 @@
 
 ***
 
-- Dragon (Old - in latest versions use dragon head instead of dragon egg)
+- Dragon (OLD)
   
 <img src="https://i.imgur.com/MhZRxc9.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Dragon (CURRENT)
+
+<img src="https://i.imgur.com/b5SCqZa.png" alt="crafting recipe" width="300" height="139"/>  
 
 ***
 
@@ -234,9 +261,19 @@
 
 ***
 
-- Wither (Old - in latest versions use 3 wither skulls in upper row instead of 1)
+- Wither (OLD)
   
 <img src="https://i.imgur.com/PaQZrJB.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Wither (CURRENT)
+
+<img src="https://i.imgur.com/R7uVHIk.png" alt="crafting recipe" width="300" height="139"/>  
+
+*** 
+
+- Warden
+
+<img src="https://i.imgur.com/aiPXo9J.png" alt="crafting recipe" width="300" height="139"/>  
 
 ***
 
@@ -294,6 +331,10 @@
 
 ***
 
-- Squid (Old - additionally use glowing squid ink on the corners in latest versions)
+- Squid (OLD)
   
 <img src="https://i.imgur.com/8HeekpR.png" alt="crafting recipe" width="300" height="139"/>  
+
+- Squid (CURRENT)
+
+<img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  

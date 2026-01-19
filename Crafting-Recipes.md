@@ -338,3 +338,33 @@
 - Squid (CURRENT)
 
 <img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  
+
+## Missing Recipes (Text Description)
+- **Hay Traveler's Backpack**:
+  - Standard Backpack in middle, surrounded by Wheat (8x Wheat).
+- **Warden Traveler's Backpack**:
+  - Top Row: Echo Shard, Echo Shard, Echo Shard
+  - Middle Row: Echo Shard, Standard Backpack, Echo Shard
+  - Bottom Row: Echo Shard, Ward Armor Trim Smithing Template, Echo Shard
+- **Fox Traveler's Backpack**:
+  - Standard Backpack in middle, surrounded by Sweet Berries (8x Sweet Berries).
+- **Quartz Traveler's Backpack**:
+  - Top Row: Quartz Gem, Quartz Block, Quartz Gem
+  - Middle Row: Quartz Gem, Standard Backpack, Quartz Gem
+  - Bottom Row: Quartz Gem, Quartz Block, Quartz Gem
+- **Furnace Upgrade**:
+  - Top Row: Furnace
+  - Middle Row: Blank Upgrade
+  - Bottom Row: Chest
+- **Smoker Upgrade**:
+  - Top Row: Smoker
+  - Middle Row: Blank Upgrade
+  - Bottom Row: Chest
+- **Blast Furnace Upgrade**:
+  - Top Row: Blast Furnace
+  - Middle Row: Blank Upgrade
+  - Bottom Row: Chest
+- **Refill Upgrade**:
+  - Top Row: Dropper
+  - Middle Row: Blank Upgrade
+  - Bottom Row: Redstone Dust, Redstone Dust, Redstone Dust%

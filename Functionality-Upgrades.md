@@ -46,3 +46,16 @@ Provides a trash slot for manual item deletion and filters to automatically void
 Allows listening to music.  
 Accepts only music disks in the slot.  
 Music is available only for player who wears the backpack, other players do not hear the music.  
+
+- ## Furnace Upgrade
+Adds a furnace to the backpack. Works like a standard furnace.
+
+- ## Smoker Upgrade
+Adds a smoker to the backpack. Works like a standard smoker (cooks food faster).
+
+- ## Blast Furnace Upgrade
+Adds a blast furnace to the backpack. Works like a standard blast furnace (smelts ores faster).
+
+- ## Refill Upgrade
+Automatically refills items in your inventory from the backpack storage when the stack is depleted.  
+**Applying upgrade without changing the filter settings will not refill any items.**

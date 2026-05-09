@@ -3,3 +3,6 @@ Hold the desired sleeping bag in your hand and Shift + Right-click on a placed b
 
 ## Detach Sleeping Bag:
 Open the backpack inventory while equipped or on the ground, find the sleeping bag button, and click it while holding Shift
+
+Disclaimer:  
+_Attach/Detach functionality available only on 1.20.1, 1.21.1, 26.1.2+_

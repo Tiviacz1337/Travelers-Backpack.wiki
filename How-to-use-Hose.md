@@ -1,4 +1,4 @@
-### CURRENT FUNCTIONALITY (1.20.1, 1.21.1, 1.21.11+)
+### Current functionality (1.20.1, 1.21.1, 1.21.11+)
 
 ### Usage
 Remember, to use the hose, you must have the backpack equipped on your back! Otherwise, it won't work. The hose mimics vanilla bucket interactions and allows you to access your tanks' contents.
@@ -18,7 +18,7 @@ By default, the hose is attached to the left tank of your backpack and set to Su
 ***
 
 
-### OLD FUNCTIONALITY (Older versions, not supported versions)
+### Old functionality (Older versions, not supported versions)
 First, you have to wear backpack (Hose can only be used with backpack equipped), then you have to attach the hose to the tank, by pressing **right mouse button**. Tank is selected if its border is white, this also means that hose is active. Hose attachment resets everytime when you take off your backpack or remove hose from inventory, so make sure that any of the tanks is selected. There are 3 hose modes, which I'll describe below:
 
 - **Suck Mode**

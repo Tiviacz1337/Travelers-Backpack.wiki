@@ -5,7 +5,7 @@ FAQ:
 - [How to unequip the backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#unequip-backpack-curiostrinketsaccessories-integration-disabled)
 - [How do functionality upgrades work? How to craft them?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
 - [How to attach/change/detach sleeping bag?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Changing-sleeping-bag)
-- [How can I revert custom backpack skin back to standard backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/_edit#revert-custom-backpack-to-standard)
+- [How can I revert custom backpack skin back to standard backpack?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki#revert-custom-backpack-to-standard)
 - [My ability doesn't work, what to do?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Home/#toggle-ability)
 - [How to use Tool Slots?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Tool-swapping)
 - [How to use Hose?](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/How-to-use-Hose)

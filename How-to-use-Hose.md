@@ -1,3 +1,24 @@
+### CURRENT FUNCTIONALITY (1.20.1, 1.21.1, 1.21.11+)
+
+### Usage
+Remember, to use the hose, you must have the backpack equipped on your back! Otherwise, it won't work. The hose mimics vanilla bucket interactions and allows you to access your tanks' contents.
+
+### Hose modes
+- **Suck Mode** - You can pick up fluid from the world or - <u>when clicking on a suitable tank</u> - transfer fluid from the clicked tank to your backpack's tank.
+
+- **Spill Mode** - You can spill fluid into the world or - <u>when clicking on a suitable tank</u> - transfer fluid from your backpack's tank to the clicked tank.
+
+- **Drink Mode** - Allows the player to drink the contents of certain tanks - <u>not all fluids are drinkable</u>, and some of them may give special effects.
+
+### Change Hose Mode/Attached Tank
+If you hold the Hose item in your main hand and have the backpack equipped, press **Z** (configurable in controls) to open the mode/tank selection wheel.  
+By default, the hose is attached to the left tank of your backpack and set to Suck Mode.
+
+
+***
+
+
+### OLD FUNCTIONALITY (Older versions, not supported versions)
 First, you have to wear backpack (Hose can only be used with backpack equipped), then you have to attach the hose to the tank, by pressing **right mouse button**. Tank is selected if its border is white, this also means that hose is active. Hose attachment resets everytime when you take off your backpack or remove hose from inventory, so make sure that any of the tanks is selected. There are 3 hose modes, which I'll describe below:
 
 - **Suck Mode**

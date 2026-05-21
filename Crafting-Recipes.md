@@ -1,3 +1,9 @@
+**If specific recipe doesn't work you might be using older version of the mod, where recipe was diffrent - in this case I suggest using recipe viewer mod like [JEI](https://modrinth.com/project/u6dRKJwZ) to see the recipes in-game !!!**
+
+**See Bottom of the page for some old recipes**
+
+***
+
 - Apply Tier Upgrade to Backpack (Smithing Table) (The backpack must be upgraded sequentially according to the recipes below)
 
 <img src="https://i.imgur.com/BzD3Rhn.png" alt="crafting recipe" width="300" height="139"/>\
@@ -7,17 +13,7 @@
 
 ***
 
-- Apply Crafting Upgrade to Backpack (Smithing Table) [OLD] - If it doesn't work see this [link](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
-
-<img src="https://i.imgur.com/GG6Guuf.png" alt="crafting recipe" width="300" height="139"/>
-
-***
-
-- (OLD) Traveler's Backpack
-
-<img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
-
-- (CURRENT) Traveler's Backpack  
+- Traveler's Backpack  
 
 <img src="https://i.imgur.com/TM3YoCZ.png" alt="crafting recipe" width="300" height="139"/><br>
 
@@ -41,12 +37,6 @@
 
 ***
 
-- (OLD) Tier upgrades
-
-<img src="https://i.imgur.com/GUZPhLJ.gif" alt="crafting recipe" width="300" height="139"/>
-
-- (CURRENT) Tier Upgrades
-
 - Blank Upgrade
 <img src="https://i.imgur.com/ORpC62a.png" alt="crafting recipe" width="300" height="139"/>  
 
@@ -61,12 +51,6 @@
 
 - Netherite Tier Upgrade
 <img src="https://i.imgur.com/Bc5vPtH.png" alt="crafting recipe" width="300" height="139"/>  
-
-***
-
-- Crafting upgrade (OLD - for current upgrades recipes see this [link](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
-
-<img src="https://i.imgur.com/H7PG6wT.png" alt="crafting recipe" width="300" height="139"/>
 
 ***
 
@@ -222,11 +206,7 @@
 
 ***
 
-- Dragon (OLD)
-  
-<img src="https://i.imgur.com/MhZRxc9.png" alt="crafting recipe" width="300" height="139"/>  
-
-- Dragon (CURRENT)
+- Dragon
 
 <img src="https://i.imgur.com/b5SCqZa.png" alt="crafting recipe" width="300" height="139"/>  
 
@@ -268,11 +248,7 @@
 
 ***
 
-- Wither (OLD)
-  
-<img src="https://i.imgur.com/PaQZrJB.png" alt="crafting recipe" width="300" height="139"/>  
-
-- Wither (CURRENT)
+- Wither
 
 <img src="https://i.imgur.com/R7uVHIk.png" alt="crafting recipe" width="300" height="139"/>  
 
@@ -338,10 +314,50 @@
 
 ***
 
+- Squid
+
+<img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  
+
+*** 
+
+**OLD RECIPES**
+
+- (OLD) Traveler's Backpack
+
+<img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- Apply Crafting Upgrade to Backpack (Smithing Table) [OLD] - If it doesn't work see this [link](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
+
+<img src="https://i.imgur.com/GG6Guuf.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- (OLD) Tier upgrades
+
+<img src="https://i.imgur.com/GUZPhLJ.gif" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- Crafting upgrade (OLD - for current upgrades recipes see this [link](https://github.com/Tiviacz1337/Travelers-Backpack/wiki/Functionality-Upgrades)
+
+<img src="https://i.imgur.com/H7PG6wT.png" alt="crafting recipe" width="300" height="139"/>
+
+***
+
+- Dragon (OLD)
+  
+<img src="https://i.imgur.com/MhZRxc9.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
+- Wither (OLD)
+  
+<img src="https://i.imgur.com/PaQZrJB.png" alt="crafting recipe" width="300" height="139"/>  
+
+***
+
 - Squid (OLD)
   
 <img src="https://i.imgur.com/8HeekpR.png" alt="crafting recipe" width="300" height="139"/>  
-
-- Squid (CURRENT)
-
-<img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  

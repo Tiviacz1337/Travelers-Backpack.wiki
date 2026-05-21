@@ -345,15 +345,3 @@
 - Squid (CURRENT)
 
 <img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  
-
-## Missing Recipes (Text Description)
-- **Warden Traveler's Backpack**:
-  - Top Row: Echo Shard, Echo Shard, Echo Shard
-  - Middle Row: Echo Shard, Standard Backpack, Echo Shard
-  - Bottom Row: Echo Shard, Ward Armor Trim Smithing Template, Echo Shard
-- **Fox Traveler's Backpack**:
-  - Standard Backpack in middle, surrounded by Sweet Berries (8x Sweet Berries).
-- **Quartz Traveler's Backpack**:
-  - Top Row: Quartz Gem, Quartz Block, Quartz Gem
-  - Middle Row: Quartz Gem, Standard Backpack, Quartz Gem
-  - Bottom Row: Quartz Gem, Quartz Block, Quartz Gem

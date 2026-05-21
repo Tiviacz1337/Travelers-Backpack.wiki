@@ -49,19 +49,29 @@ Accepts only music disks in the slot.
 Music is available only for player who wears the backpack, other players do not hear the music.  
 
 - ## Furnace Upgrade
+![furnace icon](https://github.com/user-attachments/assets/96c4815e-9623-45c3-9927-255c251c2328)  
+![Furnace](https://github.com/user-attachments/assets/58ba14d2-f768-4eb7-abe5-de6722ac35c5)  
 Adds a furnace to the backpack. Works like a standard furnace.
 
 - ## Smoker Upgrade
+![Smoker icon](https://github.com/user-attachments/assets/7e1ba307-df29-4d89-9ca1-320ed8cd4b10)  
+![Smoker](https://github.com/user-attachments/assets/54664324-7acf-40e7-a68b-8ce2e1ae3e83)  
 Adds a smoker to the backpack. Works like a standard smoker (cooks food faster).
 
 - ## Blast Furnace Upgrade
+![Blast icon](https://github.com/user-attachments/assets/fbc77099-8f81-49b9-a3bf-d50cdb390f96)  
+![Blast](https://github.com/user-attachments/assets/1cfde32b-c285-4bf2-80ba-44bdbdd0f96b)  
 Adds a blast furnace to the backpack. Works like a standard blast furnace (smelts ores faster).
 
 - ## Refill Upgrade
+![Refill icon](https://github.com/user-attachments/assets/9998e588-a6db-4828-b27e-b20e8a92f8d9)  
+![Refill](https://github.com/user-attachments/assets/9fab75a2-55c3-4558-873c-906257f58493)  
 Automatically refills items in your inventory from the backpack storage when the stack is depleted.  
 **Applying upgrade without changing the filter settings will not refill any items.**
 
 - ## Lantern Upgrade
+![Lantern icon](https://github.com/user-attachments/assets/b8d0e349-ac9c-4738-904a-20c34712aba7)  
+![Lantern](https://github.com/user-attachments/assets/b76cd4b1-bf7d-469e-a154-982aaa215928)  
 Provides light around player.  
 This upgrade requires [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) installed on the client. Without it upgrade will simply do nothing.  
 Lantern Upgrade Item will either show "Dynamic Lighting Active" or "Dynamic Lighting Inactive" tooltip to inform if mod is installed.  

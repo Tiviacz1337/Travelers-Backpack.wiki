@@ -17,8 +17,15 @@
 
 <img src="https://i.imgur.com/Ey5lTBv.png" alt="crafting recipe" width="300" height="139"/>
 
-- (CURRENT) Traveler's Backpack
-<img src="https://i.imgur.com/h6sw8j0.gif" alt="crafting recipe" width="300" height="139"/>
+- (CURRENT) Traveler's Backpack  
+
+<img src="https://i.imgur.com/TM3YoCZ.png" alt="crafting recipe" width="300" height="139"/><br>
+
+<img src="https://i.imgur.com/ipnAuml.png" alt="crafting recipe" width="300" height="139"/><br>  
+
+<img src="https://i.imgur.com/cEVfWws.png" alt="crafting recipe" width="300" height="139"/><br>
+
+<img src="https://i.imgur.com/cyl62oN.png" alt="crafting recipe" width="300" height="139"/><br>
 
 ***
 

@@ -1,6 +1,6 @@
-**If specific recipe doesn't work you might be using older version of the mod, where recipe was diffrent - in this case I suggest using recipe viewer mod like [JEI](https://modrinth.com/project/u6dRKJwZ) to see the recipes in-game !!!**
+**If a specific recipe doesn't work, you might be using an older version of the mod where the recipe was different. In this case, I suggest using a recipe viewer mod like [JEI](https://modrinth.com/project/u6dRKJwZ) to see the recipes in-game!**
 
-**See Bottom of the page for some old recipes**
+**Check the bottom of the page for older recipes**
 
 ***
 

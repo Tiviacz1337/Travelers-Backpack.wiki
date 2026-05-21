@@ -18,4 +18,4 @@
 * [Submitting translations](Submitting-translations)
 ***
 * [[Outdated] Inventory Preview](Inventory-Preview)
-* [[Outdated] Buttons in Backpack Inventory](Buttons-in-Backpack-Inventory)
+* [[Outdated] Buttons in Backpack Inventory]([Outdated]-Buttons-in-Backpack-Inventory)

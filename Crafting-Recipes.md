@@ -347,8 +347,6 @@
 <img src="https://i.imgur.com/Vjb3nYn.png" alt="crafting recipe" width="300" height="139"/>  
 
 ## Missing Recipes (Text Description)
-- **Hay Traveler's Backpack**:
-  - Standard Backpack in middle, surrounded by Wheat (8x Wheat).
 - **Warden Traveler's Backpack**:
   - Top Row: Echo Shard, Echo Shard, Echo Shard
   - Middle Row: Echo Shard, Standard Backpack, Echo Shard

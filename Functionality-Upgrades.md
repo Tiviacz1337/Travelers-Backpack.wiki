@@ -15,6 +15,7 @@ Splash and lingering potions can also be stored and used with the hose in spill 
 ![Crafting](https://github.com/user-attachments/assets/e5748d8f-a743-4dba-b5c7-575677c23d4d)  
 Adds a crafting grid to the backpack.  
 An arrow in the upgrade tab determines whether the crafted item goes to the backpack or the player's inventory when shift-clicked.  
+Optional compatibility with Crafting Tweaks is available - installing this mod will show buttons in upgrade tab. 
 
 - ## Feeding Upgrade  
 ![feeding_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/513b7be1-0aaa-471e-b633-bebd335e5b11)  
@@ -59,3 +60,8 @@ Adds a blast furnace to the backpack. Works like a standard blast furnace (smelt
 - ## Refill Upgrade
 Automatically refills items in your inventory from the backpack storage when the stack is depleted.  
 **Applying upgrade without changing the filter settings will not refill any items.**
+
+- ## Lantern Upgrade
+Provides light around player.  
+This upgrade requires [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) installed on the client. Without it upgrade will simply do nothing.  
+Lantern Upgrade Item will either show "Dynamic Lighting Active" or "Dynamic Lighting Inactive" tooltip to inform if mod is installed.  

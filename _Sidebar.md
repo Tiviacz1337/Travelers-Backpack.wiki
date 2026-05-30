@@ -3,7 +3,7 @@
 * [Functionality Upgrades](Functionality-Upgrades)
 * [Tool swapping](Tool-swapping)
 * [How to use Hose](How-to-use-Hose)
-* [Attach/Change/Detach sleeping bag](Changing-sleeping-bag)
+* [Attach/Change/Detach sleeping bag](Change-sleeping-bag)
 * [Dyeing & Washing Backpack](Dyeing-&-Washing-Backpack)
 * [Draining fluid from tanks](Draining-fluid-from-tanks)
 * [Fluid Effects](Fluid-Effects)

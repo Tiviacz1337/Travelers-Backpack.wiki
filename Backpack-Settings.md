@@ -8,4 +8,4 @@ In Backpack Settings you can change following things:
 - Toggle backpack visibility - Choose whether or not the backpack is rendered on your character's back.
 - Toggle Supporter Star badge visibility - Choose whether to display the Supporter Star badge. For more information regarding the badge, visit: https://ko-fi.com/tiviacz1337
 
-<img width="316" height="620" alt="image" src="https://github.com/user-attachments/assets/9e959a1f-22e2-4ac0-92dd-9d032a8de232" />
+<img width="211" height="413" alt="image" src="https://github.com/user-attachments/assets/9e959a1f-22e2-4ac0-92dd-9d032a8de232" />

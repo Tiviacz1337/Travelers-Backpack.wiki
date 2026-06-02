@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Crafting Recipes](Crafting-Recipes)
 * [Functionality Upgrades](Functionality-Upgrades)
+* [Backpack Settings](Backpack-Settings)
 * [Tool swapping](Tool-swapping)
 * [How to use Hose](How-to-use-Hose)
 * [How to use or change sleeping bag](Change-sleeping-bag)

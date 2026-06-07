@@ -1,6 +1,4 @@
-Traveler's Backpack adds few items to loot tables, you can see all loot tables modifications here.
-
-***
+## Loot generated in chests
 
 * **Abandoned Mineshaft**  
   Standard Traveler's Backpack - 6% Chance  
@@ -40,5 +38,11 @@ Traveler's Backpack adds few items to loot tables, you can see all loot tables m
   Gold Tier Upgrade - 7% Chance  
   Diamond Tier Upgrade - 6% Chance 
 
-Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Librarian Villager on 3rd level (Journeyman)
+## Loot generated on mobs
 
+Hostile mobs can spawn naturally with backpack equipped.
+//WIP
+
+## Villager trades
+
+Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Librarian Villager on 3rd level (Journeyman)

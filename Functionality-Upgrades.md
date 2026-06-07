@@ -2,6 +2,9 @@ You can equip your backpack with a few functionality upgrades. Any upgrade can b
   
 ![GIF Applying upgrades](https://github.com/user-attachments/assets/6563bfed-248c-477d-b2bf-9737d8e36f8b)  
 
+## Keybinds for upgrades
+You can assign keybinds in the controls menu for the first 4 upgrade slots. This allows you to toggle the upgrades on or off with a single key press, without needing to open the backpack interface.  
+
 - ## Tanks Upgrade  
 ![tanks_upgrade_scaled_5x_pngcrushed](https://github.com/user-attachments/assets/915d1ab7-b4e9-440c-b0ca-577684c70b8d)  
 ![Tanks](https://github.com/user-attachments/assets/152126b7-6b65-44ea-b898-fcaa9fdfc910)  

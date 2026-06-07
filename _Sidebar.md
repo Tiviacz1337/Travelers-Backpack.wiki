@@ -10,6 +10,7 @@
 * [Draining fluid from tanks](Draining-fluid-from-tanks)
 * [Fluid Effects](Fluid-Effects)
 * [Resetting backpack](Resetting-backpack)
+* [Slowness Debuff](Slowness-debuff)
 * [Loot](Loot)
 * [Automation](Automation)
 * [Commands](Commands)

@@ -1,3 +1,6 @@
+## Use Sleeping Bag
+Either place the backpack on the ground to manually unfold the sleeping bag and sleep, or equip it to use the quick-sleep function. In either case, you need to click the sleeping bag button in the backpack's interface.
+
 ## Attach/Change Sleeping Bag:  
 Hold the desired sleeping bag in your hand and Shift + Right-click on a placed backpack on the ground to attach/change it 
 

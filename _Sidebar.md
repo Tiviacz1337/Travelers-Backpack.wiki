@@ -5,7 +5,7 @@
 * [Tool swapping](Tool-swapping)
 * [Backpack Storage Controls](Backpack-Storage-Controls)
 * [How to use Hose](How-to-use-Hose)
-* [How to use or change sleeping bag](Change-sleeping-bag)
+* [How to use or change sleeping bag](Sleeping-bag)
 * [Dyeing & Washing Backpack](Dyeing-&-Washing-Backpack)
 * [Draining fluid from tanks](Draining-fluid-from-tanks)
 * [Fluid Effects](Fluid-Effects)

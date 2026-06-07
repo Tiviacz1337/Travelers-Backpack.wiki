@@ -1,6 +1,8 @@
 ## Use Sleeping Bag
 Either place the backpack on the ground to manually unfold the sleeping bag and sleep, or equip it to use the quick-sleep function. In either case, you need to click the sleeping bag button in the backpack's interface.
 
+**Note:** Sleeping bag does not reset your spawn point, so it works great as a portable utility to skip the night. To make the sleeping bag set the spawn point simply change _enableSleepingBagSpawnPoint_ to true in the mod's config.
+
 ## Attach/Change Sleeping Bag:  
 Hold the desired sleeping bag in your hand and Shift + Right-click on a placed backpack on the ground to attach/change it 
 

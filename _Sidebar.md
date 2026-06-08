@@ -3,7 +3,7 @@
 * [Functionality Upgrades](Functionality-Upgrades)
 * [Backpack Settings](Backpack-Settings)
 * [Tool swapping](Tool-swapping)
-* [Backpack Inventory Controls](Backpack-Storage-Controls)
+* [Backpack Inventory Controls](Backpack-Inventory-Controls)
 * [How to use Hose](How-to-use-Hose)
 * [How to use or change sleeping bag](Sleeping-bag)
 * [Dyeing & Washing Backpack](Dyeing-&-Washing-Backpack)

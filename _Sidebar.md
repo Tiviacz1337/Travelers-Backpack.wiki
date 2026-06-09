@@ -7,6 +7,7 @@
 * [Backpack Tooltip & Quick Stashing](Backpack-Tooltip-&-Quick-Stashing)
 * [How to use Hose](How-to-use-Hose)
 * [How to use or change sleeping bag](Sleeping-bag)
+* [Quick Equip/Unequip Backpack](Quick-Equip/Unequip)
 * [Dyeing & Washing Backpack](Dyeing-&-Washing-Backpack)
 * [Draining fluid from tanks](Draining-fluid-from-tanks)
 * [Fluid Effects](Fluid-Effects)

@@ -66,5 +66,8 @@ Hostile mobs can spawn naturally with a backpack equipped with a default chance 
 - Change which backpack variants are allowed to spawn on mobs  
 
 ## Villager trades
+**After 26.1+**  
+Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Wandering Trader  
 
+**Before 26.1+**  
 Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Librarian Villager on 3rd level (Journeyman)

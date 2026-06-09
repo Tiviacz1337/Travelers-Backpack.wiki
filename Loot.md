@@ -40,8 +40,24 @@
 
 ## Loot generated on mobs
 
-Hostile mobs can spawn naturally with backpack equipped.
-//WIP
+Hostile mobs can spawn naturally with a backpack equipped with a default chance of 0.5%. When spawned, these backpacks feature:
+- guaranteed sleeping bag (with a randomly selected color)
+- 50% chance to have a Tanks Upgrade installed
+- 25% chance for the backpack itself to be dyed a random color
+
+<img width="844" height="558" alt="backpack spawned on mob" src="https://github.com/user-attachments/assets/a3c69e07-a534-461c-ab42-70886f2e1375" />
+
+**Overworld mobs that can spawn with backpack:**
+- Zombie, Skeleton, Enderman  
+
+**Nether mobs that can spawn with backpack:**
+- Piglin, Wither Skeleton  
+
+**Backpacks that can spawn on overworld mobs:**
+- Standard, Diamond, Gold, Emerald, Iron, Lapis, Redstone, Coal, Bookshelf, Sandstone, Snow, Sponge, Cake, Cactus, Hay, Melon, Pumpkin, Creeper, Enderman, Skeleton, Spider, Bee, Wolf, Fox, Ocelot, Horse, Cow, Pig, Sheep, Chicken, Squid
+
+**Backpacks that can spawn on nether mobs:**
+- Quartz, Nether, Blaze, Ghast, Magma Cube, Wither  
 
 ## Villager trades
 

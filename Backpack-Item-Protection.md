@@ -1,0 +1,3 @@
+The backpack is designed to keep your items safe no matter what happens. When dropped as an item in the world, it features several built-in protections:
+- Void Protection: If thrown or dropped into the void, the backpack will not be destroyed. Instead, it will safely levitate at the bottom of the world, waiting to be retrieved. (Can be disabled in the config)
+- Fire & Damage Immunity: The item is completely fireproof and indestructible. It survives being dropped into lava, fire, cacti, or being caught in explosions (TNT, Creepers). (Can be disabled in the config)

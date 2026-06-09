@@ -14,6 +14,7 @@ Remember, to use the hose, you must have the backpack equipped on your back! Oth
 If you hold the Hose item in your main hand and have the backpack equipped, press **Z** (configurable in controls) to open the mode/tank selection wheel.  
 By default, the hose is attached to the left tank of your backpack and set to Suck Mode.
 
+<img width="800" height="441" alt="Hose modes gif" src="https://github.com/user-attachments/assets/b005eb4b-f4d0-4ec1-b831-fb7b6dfa582b" />
 
 ***
 

@@ -11,6 +11,7 @@
 * [Dyeing & Washing Backpack](Dyeing-&-Washing-Backpack)
 * [Draining fluid from tanks](Draining-fluid-from-tanks)
 * [Fluid Effects](Fluid-Effects)
+* [Backpack Item Protection](Backpack-Item-Protection)
 * [Resetting backpack](Resetting-backpack)
 * [Slowness Debuff](Slowness-debuff)
 * [Loot](Loot)

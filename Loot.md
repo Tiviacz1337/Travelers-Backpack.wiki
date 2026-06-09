@@ -59,6 +59,12 @@ Hostile mobs can spawn naturally with a backpack equipped with a default chance 
 **Backpacks that can spawn on nether mobs:**
 - Quartz, Nether, Blaze, Ghast, Magma Cube, Wither  
 
+**Configuration options:**
+- Enable or disable entities spawning with backpacks entirely
+- Modify spawn chance
+- Change allowed entities that can spawn with backpack
+- Change which backpack variants are allowed to spawn on mobs  
+
 ## Villager trades
 
 Additionally Traveler's Backpack adds **Villager Traveler's Backpack** to poll of trades for Librarian Villager on 3rd level (Journeyman)

@@ -18,6 +18,7 @@
 * [Loot](Loot)
 * [Automation](Automation)
 * [Commands](Commands)
+* [Integrations with other Mods](Integrations-with-other-mods)
 * [List of available abilities](List-of-available-abilities)
 * [Advanced Abilities Description](Advanced-Abilities-Description)
 ***

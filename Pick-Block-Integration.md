@@ -1,0 +1,1 @@
+In vanilla Minecraft, Pick Block (default: Middle-Click) only checks your standard inventory. When you equip a backpack, this functionality automatically extends to include the backpack's contents as well.

@@ -3,7 +3,7 @@
 * [Functionality Upgrades](Functionality-Upgrades)
 * [Backpack Settings](Backpack-Settings)
 * [Tool swapping](Tool-swapping)
-* [Pick Block Integration(Pick-Block-Integration)
+* [Pick Block Integration](Pick-Block-Integration)
 * [Backpack Inventory Controls](Backpack-Inventory-Controls)
 * [Backpack Tooltip & Quick Stashing](Backpack-Tooltip-&-Quick-Stashing)
 * [How to use Hose](How-to-use-Hose)

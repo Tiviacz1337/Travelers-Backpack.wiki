@@ -38,6 +38,13 @@
   Gold Tier Upgrade - 7% Chance  
   Diamond Tier Upgrade - 6% Chance 
 
+* **Abandoned Camp Common Chest (26.3+)**  
+  Standard Traveler's Backpack - 6% Chance  
+
+* **Abandoned Camp Secret Chest (26.3+)**  
+  Iron Tier Upgrade - 5% Chance  
+  Gold Tier Upgrade - 4% Chance  
+
 **OUTDATED LOOT (AVAILABLE IN OLDER VERSIONS)**  
 * **Village Armorer (instead of Pillager Outpost)**  
   Iron Golem Traveler's Backpack - 10% Chance  

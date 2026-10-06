@@ -11,6 +11,8 @@ If you have a backpack equipped, hold **Z** (configurable in the controls menu) 
 Additionally, you can adjust the following in the config settings:
 - Auto-swapping to the hovered tool when releasing the menu key (default true)
 - Tool tooltip visibility
+- Empty tool slots visibility  
+- Hotbar scrolling while the menu is open  
 - Menu opacity
 - Menu position on the screen
 - Whether the backpack icon renders in the center of the menu

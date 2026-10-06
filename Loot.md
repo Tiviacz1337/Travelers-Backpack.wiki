@@ -6,8 +6,8 @@
   Bat Traveler's Backpack - 5% Chance  
   Gold Tier Upgrade - 4% Chance
 
-* **Village Armorer**  
-  Iron Golem Traveler's Backpack - 10% Chance  
+* **Pillager Outpost** (Versions released after 28th September 2026)  
+  Iron Golem Traveler's Backpack - 6% Chance  
 
 * **Monster Room**  
   Standard Traveler's Backpack - 6% Chance  
@@ -37,6 +37,10 @@
 * **End City Treasure**  
   Gold Tier Upgrade - 7% Chance  
   Diamond Tier Upgrade - 6% Chance 
+
+**OUTDATED LOOT (AVAILABLE IN OLDER VERSIONS)**  
+* **Village Armorer (instead of Pillager Outpost)**  
+  Iron Golem Traveler's Backpack - 10% Chance  
 
 ## Loot generated on mobs
 

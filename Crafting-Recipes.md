@@ -13,6 +13,18 @@
 
 ***
 
+- **Install Traveler's Backpack Simple Upgrading for easier upgrading recipes - [Link to CurseForge](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-simple-upgrading)**
+
+<img src="https://i.imgur.com/HPZCJ2X.png" alt="crafting recipe" width="300" height="139"/><br>
+
+<img src="https://i.imgur.com/HyLo6Sn.png" alt="crafting recipe" width="300" height="139"/><br>
+
+<img src="https://i.imgur.com/1VqWGOj.png" alt="crafting recipe" width="300" height="139"/><br>
+
+<img src="https://i.imgur.com/VmdnEhr.png" alt="crafting recipe" width="300" height="139"/><br>
+
+***
+
 - Traveler's Backpack  
 
 <img src="https://i.imgur.com/TM3YoCZ.png" alt="crafting recipe" width="300" height="139"/><br>

@@ -47,6 +47,10 @@
 
 <img src="https://i.imgur.com/Rv90ovL.png" alt="crafting recipe" width="300" height="139"/>
 
+- Sleeping bag (26.3+) (All wool colors can be used instead of red)  
+
+<img src="https://i.imgur.com/JAnSj2w.png" alt="crafting recipe" width="300" height="139"/>
+
 ***
 
 - Blank Upgrade
